@@ -1,0 +1,28 @@
+.app {
+  max-width: 600px;
+  margin: 4rem auto;
+  text-align: center;
+  font-family: system-ui, sans-serif;
+}
+
+button {
+  padding: 0.6rem 1.4rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background: #646cff;
+  color: #fff;
+}
+
+button:hover {
+  background: #535bf2;
+}
+
+.response {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: #f0f0f0;
+  border-radius: 6px;
+  font-weight: 600;
+}
